@@ -1,0 +1,13 @@
+#!/usr/bin/perl
+
+# sleep for a certain number of microseconds
+# does not compensate for its own runtime
+
+use strict ;
+use warnings ;   
+
+use Time::HiRes qw( gettimeofday usleep )  ;
+
+my $it = shift ;
+unless (defined $it) { die "Require microsecond delay\n" ; }
+my $dt = usleep ($it) ;
