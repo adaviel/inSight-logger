@@ -1,6 +1,9 @@
 #!/usr/bin/perl
 #
-# use candump -t a can0
+# utility to decode CANBUS messages from ReLion InSight batteries
+# this version uses VT100 escape codes to update a compatible terminal window
+#
+# use "candump -t a can0 | ./can-decode-vt.pl"
 #
 use strict ;
 use warnings ;

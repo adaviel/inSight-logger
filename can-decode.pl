@@ -1,6 +1,9 @@
 #!/usr/bin/perl
 #
-# use candump -t a can0
+# utility to decode CANBUS messages from ReLion InSight batteries
+#
+# use "candump -t a can0 | ./can-decode.pl"
+# or "candump -t a can0 > data.asc  ; cat data.asc | ./can-decode.pl"
 #
 use strict ;
 use warnings ;   
